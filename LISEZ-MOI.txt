@@ -1,4 +1,4 @@
-FLEET SUPERVISOR ACADEMY — VERSION 1.0
+FLEET SUPERVISOR ACADEMY — VERSION 1.1
 
 CONTENU
 - index.html : application autonome avec les 30 séances, simulateur de 20 camions, affectations, pannes, alertes GPS, KPI, rapport de quart et examen final.
