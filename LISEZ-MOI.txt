@@ -1,0 +1,19 @@
+FLEET SUPERVISOR ACADEMY — VERSION 1.0
+
+CONTENU
+- index.html : application autonome avec les 30 séances, simulateur de 20 camions, affectations, pannes, alertes GPS, KPI, rapport de quart et examen final.
+- manifest.webmanifest + sw.js + icônes : support PWA pour installation depuis un navigateur compatible.
+
+UTILISATION IMMÉDIATE
+1. Extraire le ZIP.
+2. Ouvrir index.html dans Chrome ou un navigateur Android récent.
+3. Les progrès sont enregistrés localement sur l'appareil.
+
+INSTALLATION COMME APPLICATION (PWA)
+Pour afficher « Installer l'application » et activer le mode hors ligne fiable, héberger le dossier sur un site HTTPS. Puis ouvrir l'adresse avec Chrome Android et choisir « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+
+LIMITES
+- Ceci est une application web/PWA, pas un APK Android natif.
+- Aucun serveur, compte utilisateur, synchronisation cloud, paiement ou connexion à une flotte réelle n'est inclus.
+- Les données de simulation sont fictives et stockées sur l'appareil.
+- Le contenu est pédagogique et ne remplace pas les procédures HSE ni la formation spécifique au logiciel du site.
